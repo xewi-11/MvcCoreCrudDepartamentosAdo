@@ -1,0 +1,26 @@
+﻿@Model Departamento
+
+<h1>Detalles del Departamento</h1>
+@if(Model!=null){
+<div class="card" style="width: 18rem;">
+    <div class="card-body">
+        <h5 class=" card-title
+">
+            ID: @Model.DEPT_NO
+        </h5>
+    
+        <h6 class="card-subtitle mb-2 text-muted">
+            Nombre: @Model.DNOMBRE
+        </h6>
+
+        <p class="card-text">
+            Localidad: @Model.LOC
+
+        </p>
+
+        <a asp-action="Index" class="card-link btn btn-primary">Volver a la lista</a>
+
+    </div>
+
+</div>
+}

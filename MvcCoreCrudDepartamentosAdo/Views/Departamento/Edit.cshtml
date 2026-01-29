@@ -1,0 +1,23 @@
+﻿@Model Departamento
+<h1>Actualizar del Departamento</h1>
+
+@if (Model != null)
+{
+    <form method="post">
+
+        <div class="mb-3">
+            <label for="dept_no" class="form-label">Id Departamento</label>
+            <input type="text" class="form-control" id="dept_no" name="dept_no" value="@Model.DEPT_NO" readonly>
+        </div>
+        <div class="mb-3">
+            <label for="dnombre" class="form-label">Nombre Departamento</label>
+            <input type="text" class="form-control" id="dnombre" name="dnombre" value="@Model.DNOMBRE">
+        </div>
+        <div class="mb-3">
+            <label for="loc" class="form-label
+    ">Localidad</label>
+            <input type="text" class="form-control" id="loc" name="loc" value="@Model.LOC">
+        </div>
+        <button type="submit" class="btn btn-primary">Actualizar Departamento</button>
+    </form>
+}
